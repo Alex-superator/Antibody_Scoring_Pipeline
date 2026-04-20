@@ -55,7 +55,5 @@ npm run dev
 *   `metadata.json`: Метаданные приложения.
 
 ---
-*Developed for Alexandria Antibody Discovery. Optimized for SOTA performance.*
+*Optimized for SOTA performance.*
 
----
-*Created with ❤️ for Alexandria Antibody Discovery.*
