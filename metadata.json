@@ -1,0 +1,6 @@
+{
+  "name": "Antibody Scoring Pipeline",
+  "description": "SOTA bioinformatics pipeline for scoring antibody properties: Toxicity, Allergenicity, Immunogenicity, and Stability using Bio-descriptors and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
